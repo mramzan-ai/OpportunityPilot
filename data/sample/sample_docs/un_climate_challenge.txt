@@ -1,0 +1,11 @@
+# UNITED NATIONS CLIMATE RESILIENCE INNOVATION GRANT 2026
+
+## Mission Statement
+The UN Innovation Fund invites software engineers, scientific startups, and civil society organizations worldwide to submit innovative solutions in climate adaptation, disaster forecasting, localized grid management, and sustainable agriculture.
+
+## Key Eligibility Terms
+1. Global Eligibility: Open to startups, research teams, and non-profit innovators from any UN member state.
+2. Open Source Commitment: All funded software, algorithms, and models must be licensed under an approved open-source license (e.g., Apache 2.0, MIT, GPLv3) to benefit public good.
+3. Stage: Working prototype or MVP with minimum TRL 4.
+4. Funding: $100,000 USD equity-free capital plus technical assistance.
+5. Deadline: 2026-09-20.

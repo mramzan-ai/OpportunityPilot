@@ -1,0 +1,179 @@
+[
+  {
+    "id": "opp_eic_accel_2026",
+    "title": "EIC Accelerator 2026 — Breakthrough DeepTech & AI Innovation Call",
+    "organization": "European Innovation Council (EIC)",
+    "source_url": "https://eic.ec.europa.eu/eic-accelerator-2026_en",
+    "source_type": "OFFICIAL_GOVERNMENT",
+    "category": "GRANT",
+    "funding_amount_min_usd": 500000.0,
+    "funding_amount_max_usd": 2500000.0,
+    "funding_currency": "EUR",
+    "funding_text": "Up to €2.5 Million non-dilutive grant + up to €15 Million equity co-investment",
+    "submission_deadline": "2026-10-15",
+    "geographic_scope": ["EU", "Associated Countries"],
+    "target_applicants": ["STARTUP", "SME"],
+    "trl_minimum": 5,
+    "trl_maximum": 8,
+    "consortium_required": false,
+    "summary": "The European Innovation Council (EIC) Accelerator supports individual Small and Medium Enterprises (SMEs), in particular Startups and spin-out companies, to develop and scale up game-changing, high-impact innovations in AI, quantum computing, clean energy, and life sciences.",
+    "objectives": [
+      "Bridge the private investment gap for high-risk deep tech innovation",
+      "Scale European innovations to global market leadership",
+      "Support technology transition from lab validation (TRL 5) to market deployment (TRL 8)"
+    ],
+    "application_process": [
+      "Stage 1: Submit short proposal (concept pitch, 10-slide deck, 3-minute video)",
+      "Stage 2: Full proposal submission with comprehensive financial and commercialization plan",
+      "Stage 3: Face-to-face jury interview with European technology and venture experts"
+    ],
+    "required_documents_raw": [
+      "Executive Pitch Deck (10 slides PDF)",
+      "Audited Financial Balance Sheets & P&L (Last 2 years)",
+      "Freedom-to-Operate (FTO) & IP Assessment",
+      "Data Management and AI Ethics Compliance Plan",
+      "Commercial Traction & Customer LOIs"
+    ]
+  },
+  {
+    "id": "opp_nsf_sbir_2026",
+    "title": "NSF SBIR Phase I: Autonomous AI Systems for Resilient Infrastructure",
+    "organization": "National Science Foundation (NSF)",
+    "source_url": "https://www.sbir.gov/opportunities/ai-automation-2026",
+    "source_type": "OFFICIAL_GOVERNMENT",
+    "category": "GRANT",
+    "funding_amount_min_usd": 275000.0,
+    "funding_amount_max_usd": 275000.0,
+    "funding_currency": "USD",
+    "funding_text": "$275,000 USD Phase I non-dilutive grant (6-12 month feasibility)",
+    "submission_deadline": "2026-11-30",
+    "geographic_scope": ["USA"],
+    "target_applicants": ["STARTUP", "SME"],
+    "trl_minimum": 3,
+    "trl_maximum": 6,
+    "consortium_required": false,
+    "summary": "The NSF Small Business Innovation Research (SBIR) program awards non-dilutive funding to US small businesses conducting high-risk, high-reward R&D on next-generation AI automation, cyber-physical grid security, and renewable energy resilience.",
+    "objectives": [
+      "Validate technical proof-of-concept for unproven scientific breakthroughs",
+      "Advance commercial viability of deep technology solutions",
+      "Stimulate US technological leadership and small business innovation"
+    ],
+    "application_process": [
+      "Submit Project Pitch (3 pages)",
+      "Upon invitation, submit Full Proposal via Research.gov",
+      "Merit review by technical and commercialization panels"
+    ],
+    "required_documents_raw": [
+      "Project Description (15 pages)",
+      "Biographical Sketches of Senior Personnel",
+      "Detailed Budget and Justification",
+      "Commercialization Plan Outline",
+      "Company Registration (SAM.gov, SBC ID)"
+    ]
+  },
+  {
+    "id": "opp_un_climate_challenge",
+    "title": "UN Global Climate Resilience Innovation Grant 2026",
+    "organization": "United Nations Innovation Fund",
+    "source_url": "https://unicef.org/innovation/climate-tech-challenge-2026",
+    "source_type": "OFFICIAL_PORTAL",
+    "category": "GRANT",
+    "funding_amount_min_usd": 50000.0,
+    "funding_amount_max_usd": 100000.0,
+    "funding_currency": "USD",
+    "funding_text": "$100,000 equity-free seed grant + global deployment pilot",
+    "submission_deadline": "2026-09-20",
+    "geographic_scope": ["Global"],
+    "target_applicants": ["STARTUP", "NGO", "RESEARCH_INSTITUTION"],
+    "trl_minimum": 4,
+    "trl_maximum": 7,
+    "consortium_required": false,
+    "summary": "Open-source frontier technology solutions tackling climate adaptation, localized energy grids, and community resilience in emerging markets.",
+    "objectives": [
+      "Deploy open-source digital public goods for climate adaptation",
+      "Support diverse and women-led technology ventures",
+      "Scale real-world pilots across developing nations"
+    ],
+    "application_process": [
+      "Online application form submission",
+      "Technical code repository and open-source license audit",
+      "Panel interview and pilot feasibility scoping"
+    ],
+    "required_documents_raw": [
+      "Open Source Software / Hardware Repository Link",
+      "Proof of Legal Incorporation",
+      "Detailed Pilot Implementation Plan",
+      "Impact Measurement Framework"
+    ]
+  },
+  {
+    "id": "opp_ted_smart_energy",
+    "title": "Commercial Public Tender: AI-Driven Smart Grid Optimization System",
+    "organization": "European Energy Procurement Agency",
+    "source_url": "https://ted.europa.eu/tender-2026-smart-energy",
+    "source_type": "OFFICIAL_GOVERNMENT",
+    "category": "TENDER",
+    "funding_amount_min_usd": 850000.0,
+    "funding_amount_max_usd": 850000.0,
+    "funding_currency": "EUR",
+    "funding_text": "€850,000 procurement contract (24-month contract)",
+    "submission_deadline": "2026-12-05",
+    "geographic_scope": ["EU", "EEA"],
+    "target_applicants": ["STARTUP", "SME", "ENTERPRISE"],
+    "trl_minimum": 6,
+    "trl_maximum": 9,
+    "consortium_required": false,
+    "summary": "Public procurement tender for an enterprise-ready AI software suite capable of predictive grid balancing, renewable energy curtailment reduction, and multi-tenant battery storage management.",
+    "objectives": [
+      "Procure commercial-off-the-shelf or near-ready AI grid management software",
+      "Integrate with European transmission system operators (TSO) protocols",
+      "Guarantee 99.95% system uptime and cybersecurity compliance"
+    ],
+    "application_process": [
+      "Register in European e-Tendering portal (TED/e-Certis)",
+      "Submit Technical Proposal (Envelope A) and Financial Bid (Envelope B)",
+      "Automated compliance check and scoring against tender evaluation criteria"
+    ],
+    "required_documents_raw": [
+      "European Single Procurement Document (ESPD)",
+      "ISO 27001 / SOC 2 Security Certification",
+      "Technical Specification Response Matrix",
+      "Fixed-price Bill of Quantities (Envelope B)"
+    ]
+  },
+  {
+    "id": "opp_biotech_fellowship",
+    "title": "Global BioTech & AI Commercialization Fellowship 2026",
+    "organization": "BioVentures Innovation Institute",
+    "source_url": "https://fellowships.biotech-accelerate.org/2026-call",
+    "source_type": "OFFICIAL_PORTAL",
+    "category": "FELLOWSHIP",
+    "funding_amount_min_usd": 150000.0,
+    "funding_amount_max_usd": 150000.0,
+    "funding_currency": "USD",
+    "funding_text": "$150,000 founder stipend + lab access & VC mentorship",
+    "submission_deadline": "2026-10-01",
+    "geographic_scope": ["Global"],
+    "target_applicants": ["FREELANCER", "STUDENT", "STARTUP", "INDIVIDUAL"],
+    "trl_minimum": 2,
+    "trl_maximum": 5,
+    "consortium_required": false,
+    "summary": "Intensive 12-month fellowship providing capital, laboratory facilities, and venture mentorship to technical founders applying generative AI to drug discovery and computational biology.",
+    "objectives": [
+      "Spin out academic research into venture-backable biotech startups",
+      "Provide computational compute credits and wet-lab access",
+      "Connect founders with top-tier healthcare venture investors"
+    ],
+    "application_process": [
+      "Submit CV, technical publication list, and venture pitch deck",
+      "Technical peer review",
+      "Finalist virtual interview"
+    ],
+    "required_documents_raw": [
+      "Curriculum Vitae (CV) of Lead Founder",
+      "Technical Abstract / Published Pre-print",
+      "Letters of Recommendation (2 required)",
+      "Venture Commercialization Hypothesis"
+    ]
+  }
+]

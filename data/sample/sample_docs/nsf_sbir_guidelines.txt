@@ -1,0 +1,21 @@
+# NATIONAL SCIENCE FOUNDATION (NSF) SBIR PHASE I PROGRAM SOLICITATION 2026
+
+## Overview & Program Goals
+The NSF Small Business Innovation Research (SBIR) program awards non-dilutive research and development funding to US-based startups and small businesses. The goal is to transform scientific discoveries and high-risk engineering breakthroughs into commercially viable products.
+
+## Eligibility Requirements
+1. Business Entity: Must be a for-profit small business concern (SBC) legally organized under the laws of the United States.
+2. US Ownership: At least 51% owned and controlled by US citizens or permanent residents.
+3. Employee Limit: Maximum of 500 employees including all affiliates.
+4. Principal Investigator: Primary employment (greater than 50%) must be with the small business at the time of award.
+5. Location: All R&D work must be performed entirely within the United States.
+
+## Phase I Award Parameters
+- Maximum Award Amount: $275,000 USD.
+- Award Duration: 6 to 12 months.
+- Focus: Technical feasibility and proof-of-concept validation for unproven scientific concepts (TRL 3-6).
+
+## Proposal Submission Milestones
+- Project Pitch: Accepted continuously.
+- Full Proposal Cutoff: 2026-11-30.
+- Mandatory Registrations: SAM.gov Unique Entity Identifier (UEI), SBA SBC Registry, Research.gov.

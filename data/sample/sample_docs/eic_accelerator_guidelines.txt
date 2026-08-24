@@ -1,0 +1,22 @@
+# EUROPEAN INNOVATION COUNCIL (EIC) ACCELERATOR 2026 OFFICIAL GUIDELINES
+
+## Section 1: Objectives & Scope
+The EIC Accelerator provides blended finance (grants up to €2.5M and equity investment up to €15M) to support Small and Medium-Sized Enterprises (SMEs), startups, and spin-outs in developing game-changing deep tech innovations. The program bridges the market failure gap where private venture capital is insufficient to de-risk high-capital R&D.
+
+## Section 2: Eligibility Criteria
+1. Legal Entity: Applicants must be a single for-profit SME (including early-stage startups) registered under the national law of an EU Member State or an Associated Country (Horizon Europe).
+2. Technology Readiness Level: Projects must build on technologies that have achieved at least TRL 5 (technology validated in relevant industrial or simulated environment). The grant component funds activities from TRL 5/6 up to TRL 8.
+3. No Consortium Requirement: Proposals must be submitted by single entities; multi-partner consortia are not eligible for the Accelerator call.
+4. Ownership: Startups must demonstrate clear IP ownership and freedom-to-operate (FTO).
+
+## Section 3: Financial Structure & Eligible Costs
+- Grant Component: Up to €2.5 million non-dilutive grant covering up to 70% of eligible direct innovation costs.
+- Equity Component: Optional direct equity or quasi-equity investment up to €15 million managed by the EIC Fund.
+- Duration: Grant execution period typically between 12 to 24 months.
+
+## Section 4: Submission Deadlines & Evaluation
+- Cut-off Date: 2026-10-15 (Stage 2 Full Application).
+- Evaluation Criteria:
+  1. Excellence: Breakthrough nature of innovation, technological feasibility.
+  2. Impact: Scale-up potential, market creation, societal and environmental benefit.
+  3. Implementation: Quality of management team, financial plan, risk mitigation.
