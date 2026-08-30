@@ -329,3 +329,6 @@ OpportunityPilot is an original, production-oriented academic engineering projec
 - **Why Multi-Agent Decomposition?** Decoupling discovery, scraping, matching, eligibility verification, scoring, and planning ensures each agent operates within a specialized, narrow context window, minimizing prompt confusion and hallucinations.
 - **Why Deterministic Scoring?** LLMs are unreliable numeric calculators. By having agents produce structured qualitative assessments and executing the arithmetic in application code, OpportunityPilot guarantees mathematical consistency and transparency.
 - **Why Strict Evidence States?** Dividing criteria into `CONFIRMED`, `INFERRED`, and `UNKNOWN` ensures users never mistake an unverified assumption for a legally binding fact.
+## 🎥 Project Demo
+
+[▶️ Watch Project Demo Video](./video/my_project_video.mp4)
