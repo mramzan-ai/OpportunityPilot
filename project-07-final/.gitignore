@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Environment and Secrets
+.env
+.env.local
+*.secret
+secrets.json
+
+# Vector DB and Local Storage
+data/storage/chroma/
+data/storage/sqlite.db
+*.sqlite3
+*.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Playwright
+.playwright/
+
+# Private Local Viva & Instructor Defense Documentation (NEVER COMMIT)
+private_docs/
+.local_docs/
+
